@@ -43,4 +43,4 @@ def test_w12_category_stats_after_claim(sample_db):
     def test_w14_stats_has_raincoat(sample_db):
         def test_xxx(sample_db):
             names = [s["類別"] for s in repository.category_stats(sample_db)]   
-    assert "雨衣" in names
+            assert "雨衣" in namespython 
